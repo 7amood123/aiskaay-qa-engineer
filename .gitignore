@@ -1,0 +1,72 @@
+# Credentials
+credentials/
+secrets/
+credentials.json
+secrets.json
+.git-credentials
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Environment files
+.env
+.env.*
+*.env
+
+# Dependencies
+node_modules/
+vendor/
+.venv/
+venv/
+
+# Temporary files and caches
+tmp/
+temp/
+.cache/
+__pycache__/
+*.tmp
+*.temp
+*.swp
+*~
+
+# Private SSH keys and local configuration
+.ssh/
+id_rsa
+id_dsa
+id_ecdsa
+id_ecdsa_sk
+id_ed25519
+id_ed25519_sk
+*.ppk
+.aws/
+.azure/
+.config/
+.codex/
+.cursor/
+.gnupg/
+.kube/
+
+# Additional credential and environment files
+.netrc
+_netrc
+.npmrc
+.pypirc
+.envrc
+.env_*
+
+# Python caches and virtual environments
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+env/
+
+# Temporary files and local logs
+*.swo
+*.bak
+*.log
+*.log.*
+logs/
